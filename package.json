@@ -39,7 +39,7 @@
   ],
   "dependencies": {
     "isbinaryfile": "5.0.7",
-    "minimatch": "10.2.6",
+    "minimatch": "11.0.10",
     "minimist": "1.2.8"
   },
   "devDependencies": {}
